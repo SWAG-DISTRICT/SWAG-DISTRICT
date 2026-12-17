@@ -14,5 +14,5 @@
 <br>
 
 <p align="center">
-  <img width="260" src="https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31oba37zv3ygoh62u47jw64xr44e&count=1&width=260&radius=0&header=0&logo=0&profile=off" />
+  <img width="350" src=https://spotify-recently-played.jeffreyca.workers.dev/svg?user=31oba37zv3ygoh62u47jw64xr44e&theme=transparent&count=1&header=0&time=0&logo=0&progress=0&profile=off />
 </p>
