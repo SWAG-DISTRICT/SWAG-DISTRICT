@@ -8,13 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://guns.lol/distrizk">
-    <img src="https://img.shields.io/badge/GUNS.LOL-454950?style=flat-square&labelColor=454950" />
-  </a>
-  &nbsp;
-  <a href="https://swag-district.atabook.org/">
-    <img src="https://img.shields.io/badge/ATABOOK-454950?style=flat-square&labelColor=454950" />
-  </a>
+  <a href="https://guns.lol/distrizk"><img src="https://img.shields.io/badge/GUNS.LOL-454950?style=flat-square&labelColor=454950" /></a><a href="https://swag-district.atabook.org/"><img src="https://img.shields.io/badge/ATABOOK-454950?style=flat-square&labelColor=454950" /></a>
 </p>
 
 <br>
